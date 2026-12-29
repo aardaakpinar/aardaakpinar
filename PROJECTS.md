@@ -97,7 +97,7 @@ _A collection of my projects, listed from newest to oldest._
 
 ### Masa
 
-- A Twitter-inspired social web application built with JavaScript and Firebase, featuring authentication, posts, interactions, and real-time synchronization.
+- It is a simple social sharing application based on Vite that uses Firebase Realtime Database.
 - **Started:** Aug 1, 2021
 
 [[SOURCE]](https://github.com/aardaakpinar/masa)
